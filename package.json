@@ -36,7 +36,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.0.4",
     "prettier": "^3.7.4",
-    "tstyche": "^7.1.0"
+    "tstyche": "^8.0.0"
   },
   "lint-staged": {
     "*.{js,jsx}": "eslint --cache --fix"
